@@ -431,11 +431,16 @@ _astro/2026-09-29-wow-forever-ruins-of-lordaeron-edward-heartweaver.6Ts_gBjL_ZmD
 _astro/2026-09-29-wow-forever-ruins-of-lordaeron-first-window.BrKCyV7w.jpg cda5e51676b6740057ef80ebe2898c27b3f658d5
 _astro/2026-09-29-wow-forever-ruins-of-lordaeron-first-window.BrKCyV7w_LBsM5.webp e168d08177a486739ef656f51d160e65e18a4e64
 _astro/2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.BHos1Aya.jpg 470076770c69cf0146e723e311bb236770aefc04
+_astro/2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.BHos1Aya_1B8GNo.webp 19fd0da7a7d9dbd834c66253191d29b970b01bfd
+_astro/2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.BHos1Aya_1TRqFM.webp f0b05ce9fabb46a92ba1a93beaf199c77deb748f
 _astro/2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.BHos1Aya_Z1ve0ke.webp ae26aae8b8af773d8380d3f8b3d6932762537488
 _astro/2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.BHos1Aya_Z20Tovi.webp 50e6da8a3ebae7a70a72f8429c4e701367bd0c07
+_astro/2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.BHos1Aya_Z252jvp.webp 55cb71932389d56be69fbe2ab306afe98cc4194a
+_astro/2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.BHos1Aya_ZVQCOb.webp a294d211297e93a68d17fdf24fac5692ce07cd2c
 _astro/2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.BHos1Aya_Zj79IO.webp ae26aae8b8af773d8380d3f8b3d6932762537488
 _astro/2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.BHos1Aya_ZxKm13.webp c4d0dee160f858f67f275ecbfc7420e4fb3658a1
 _astro/2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.BHos1Aya_Zz9COR.webp d21f1a8bcafae2dc1afa84ed39311e55d878e9a0
+_astro/2026-09-29-wow-forever-ruins-of-lordaeron-ghostly-citizens.BHos1Aya_mL0AM.webp 77d1ef3939cad3234b0c626fa633240158510d5c
 _astro/2026-09-29-wow-forever-ruins-of-lordaeron-kindled-flame.Cij3lVfa_Z1fIOqW.webp c9f7da371beb783ea7df1970d983596f60eb63d0
 _astro/2026-09-29-wow-forever-ruins-of-lordaeron-lordamere-overlook.Id1fcj6U_ZAFXfR.webp 3c222a1f4d7d77f5fc76f22160b7b0e5a338be8e
 _astro/2026-09-29-wow-forever-ruins-of-lordaeron-pillar-behind-the-baron.BWOW7aP4.jpg b6b1cac0648559d25b3454838c8a18fabf5e60ae
@@ -2316,6 +2321,11 @@ _astro/2026-11-27-wow-forever-gear-store-what-sword-hoodie.CCAJf-HO_14d5fr.webp 
 _astro/2026-11-27-wow-forever-gear-store-xalatath-t-shirt.CLVwfOGc_1i3cjO.webp 53ba915e3fb68dc278fa5c6cc67aaa6b26195244
 _astro/2026-11-27-wow-forever-gear-store-zephras-isle-poster.DagHXkGC_Z1ECg7L.webp 7f3fa5dca1817a055430227d9e272279a5bcf37d
 _astro/2026-11-27-wow-forever-gear-store-zephras-isle-t-shirt.Cafn-ypi_1g74IR.webp 6335525ef952f8c6f83718a86e8e5b6135b25c3c
+_astro/2026-11-28-wow-forever-captain-kromcrush-gossip.BY7cpNHE_18CRPK.webp f3980e6ac78bd3554895bd88222ad63edf50c1cd
+_astro/2026-11-28-wow-forever-dire-maul-gordok-ogre.9heR-iZE.jpg 5951759ccc0c5f06f5d806cb81bdfa94a39f8da5
+_astro/2026-11-28-wow-forever-dire-maul-gordok-ogre.9heR-iZE_Z1B4RtH.webp 8884aed9e04e538cc3349d010d1bbedd2507dc2b
+_astro/2026-11-28-wow-forever-dire-maul-gordok-ogre.9heR-iZE_Z1vxUpo.webp 61c1294e45af055fdf46a3cacbd02cabcff8b764
+_astro/2026-11-28-wow-forever-dire-maul-gordok-ogre.9heR-iZE_h2PQI.webp 8884aed9e04e538cc3349d010d1bbedd2507dc2b
 _astro/blackfathom-deeps-1.NId82qe6_2lLnEl.webp 6a210364d98b7c3028d6a2804a123df6df65cef5
 _astro/blackfathom-deeps-1.NId82qe6_ZtXws4.webp 33a739d88ee66d3140dc6334a49ef556576410e0
 _astro/blackfathom-deeps-1.NId82qe6_x9bLB.webp 64ea5fcb159ecfd3b70bae901ccd798ce742f30c
@@ -5190,6 +5200,7 @@ wh/inv_misc_bomb_07.jpg bc5195f94d509df26ea186ac5964d08a1f5c1e4c
 wh/inv_misc_bomb_08.jpg 2e847f3a0b6c2d93f9894349537c6d351869faaf
 wh/inv_misc_bomb_09.jpg 3c5265370ab29d8f41e0042f042a0c8fbaa2c2d8
 wh/inv_misc_bone_01.jpg b875d6c2588d6bef836928edab2a6e6d67b1b85e
+wh/inv_misc_bone_02.jpg 5410209a17b960b4cb9966be202050b627275ce1
 wh/inv_misc_bone_03.jpg 1b6c9a615fd9e5cd6e3115db33e389cfe77a809e
 wh/inv_misc_bone_04.jpg 85d2239665fd5484ec7337b2c07827cfd73de493
 wh/inv_misc_bone_05.jpg 669558d0b3bcd8a953ed099a4a2af54691c1edcb
@@ -5292,6 +5303,7 @@ wh/inv_misc_drum_02.jpg d447467b020dc8cdd83897f40f36a8e68f9458b3
 wh/inv_misc_drum_06.jpg 85b568b312a1a2503dfae226540e6169a9b30d89
 wh/inv_misc_dust_01.jpg c11f06f863f369ed6dcc7ea2587e12596eee93ad
 wh/inv_misc_dust_02.jpg 926deec6a4581cf1d8cff3a4db34819be6c1948b
+wh/inv_misc_dust_03.jpg 7f15444efe90cc4a09d5da7c02b70db2b2b83576
 wh/inv_misc_dust_04.jpg 0cfaf7d37582583a06ef9f0081ded794850df42c
 wh/inv_misc_dust_06.jpg dc7dd2de867b367cd096a83314b2d6f8f6b99806
 wh/inv_misc_dust_infinite.jpg bb0f474cff3ea68c0ea79041fc9f466f139f0644
@@ -5319,6 +5331,9 @@ wh/inv_misc_enggizmos_17.jpg 539b7686e9b638266279338ff64800ea8549731b
 wh/inv_misc_enggizmos_18.jpg 1b1ee2bcf76918ce8cb0d00886fc9b74b2e164a9
 wh/inv_misc_enggizmos_19.jpg e585a2d2d7ebae9dbc3fb40a9825a33ed7f4000e
 wh/inv_misc_enggizmos_20.jpg bc97245086bf93dc0c87e9760907313a7fd1579c
+wh/inv_misc_enggizmos_21.jpg 0aa5bd9889b38da97bc6ca708ccb1df229e5bb20
+wh/inv_misc_enggizmos_23.jpg 6071cdf3a0d891acc1170699919a221a61eb0495
+wh/inv_misc_enggizmos_24.jpg b08108437551d68db97d0960ef7ee432cb6e1bce
 wh/inv_misc_enggizmos_27.jpg 291ba46be5a3779f5f0d3e65f20da02a1f8fc287
 wh/inv_misc_enggizmos_28.jpg 0fd6d07ace07ab53783c08569e99fb90ef810746
 wh/inv_misc_enggizmos_29.jpg f4cfcc25879cc229b47d059223cd2f1ec3d2604a
@@ -5329,6 +5344,7 @@ wh/inv_misc_enggizmos_37.jpg 37569bf50c6bc03e1002103e02c76c950c451889
 wh/inv_misc_enggizmos_39.jpg 83fabd8b9b1bc5b041d7b1e54c220372a431903b
 wh/inv_misc_enggizmos_40.jpg a86b3d9fc0f65cf06702ac70eca5d9879b07ce26
 wh/inv_misc_enggizmos_41.jpg 5692a1f4b3d255f0b909ef62b5a54e0a64b64126
+wh/inv_misc_enggizmos_essencedistiller.jpg 472c4840c776425d86a4a627edff52bfbdf59bbf
 wh/inv_misc_enggizmos_swissarmy.jpg e31704badfa57d7e7a03852d0f0e6722f50db5cd
 wh/inv_misc_epicgem_01.jpg c2451029e9589831a02a1cf42cb3057b4efe94d6
 wh/inv_misc_epicgem_02.jpg 2127a824ff8e7498f2b7ec676e3b2404e0af5749
@@ -5569,6 +5585,7 @@ wh/inv_misc_herb_08.jpg ef6020f33fdc11353b5be11a892b96e0e79f5329
 wh/inv_misc_herb_09.jpg 909bd8b4dfda4cce00a7537a05aa330c60c0cbca
 wh/inv_misc_herb_10.jpg e355347b304f621ef4f1db09c2ca34a9b9383cb0
 wh/inv_misc_herb_11.jpg 941a4ed643c9d43f723cbd40a0ae61d4531d88b1
+wh/inv_misc_herb_11a.jpg 8f5e27f5e5515ab3aa7b6e7747883acbd560966d
 wh/inv_misc_herb_12.jpg a0c058b71d2b3e8437fd71db04a119dd76bf1640
 wh/inv_misc_herb_13.jpg 20f910c55039796844932caef50be09adabf9593
 wh/inv_misc_herb_14.jpg d24b98cafd2bcc6dc93ac85b7346972a5a874663
@@ -5961,6 +5978,7 @@ wh/inv_ore_mithril_01.jpg 650813de6514dac51b448ac3c200fb100039b0b8
 wh/inv_ore_mithril_02.jpg b6a34292bfe89be0ea0bcf1ac7e2131f05ceb8f4
 wh/inv_ore_oxxein.jpg 4486b98e3c872390de0e416bea6528b1ff66eb3e
 wh/inv_ore_pyrite_nugget.jpg c48a2472bc142ae6f5bf9c4e7aff7cd2b09d58ee
+wh/inv_ore_thorium_01.jpg 7d20866400fbdd1e45376356fb1c34ba7770fb95
 wh/inv_ore_thorium_02.jpg 8d3547752a439963e9122e1a3341f1e0029507c5
 wh/inv_ore_tin_01.jpg 1d17f5529adfd7aef5473c924c641de328777a58
 wh/inv_ore_truesilver_01.jpg 16ef88037eb4c430c61a355e7bcadf3bc25968f0
