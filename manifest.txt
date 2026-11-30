@@ -257,6 +257,7 @@ _astro/2026-09-27-wow-forever-black-market-agents.Boujbrkd.jpg 25b6e41742aa2accd
 _astro/2026-09-27-wow-forever-black-market-agents.Boujbrkd_1hLHek.webp 6620ff85dd806cc1470ebd194611a79fcc9f8dd2
 _astro/2026-09-27-wow-forever-black-market-agents.Boujbrkd_SdekQ.webp 9343df004ec13371b82c89fb7f34e9bc5a40eb11
 _astro/2026-09-27-wow-forever-black-market-agents.Boujbrkd_Z1EvXde.webp 703ac76fd962e0874c5ebf7a85c96afd92abf00b
+_astro/2026-09-27-wow-forever-black-market-agents.Boujbrkd_Z1sl200.webp c3766379930c1089bafb0dc4100404cc6238db24
 _astro/2026-09-27-wow-forever-black-market-agents.Boujbrkd_Z2t1Urj.webp 3731808aade71603f6c73b39be9893e20cebd7f1
 _astro/2026-09-27-wow-forever-black-market-agents.Boujbrkd_ZA7B6u.webp 0f3f6e81a0c92681a97a95f48a5e032507f9291b
 _astro/2026-09-27-wow-forever-black-market-agents.Boujbrkd_ZMG5Rm.webp 6d3bd5f6ffa0c4ea06b520a4d903d4926c68f156
@@ -2326,6 +2327,17 @@ _astro/2026-11-28-wow-forever-dire-maul-gordok-ogre.9heR-iZE.jpg 5951759ccc0c5f0
 _astro/2026-11-28-wow-forever-dire-maul-gordok-ogre.9heR-iZE_Z1B4RtH.webp 8884aed9e04e538cc3349d010d1bbedd2507dc2b
 _astro/2026-11-28-wow-forever-dire-maul-gordok-ogre.9heR-iZE_Z1vxUpo.webp 61c1294e45af055fdf46a3cacbd02cabcff8b764
 _astro/2026-11-28-wow-forever-dire-maul-gordok-ogre.9heR-iZE_h2PQI.webp 8884aed9e04e538cc3349d010d1bbedd2507dc2b
+_astro/2026-11-30-wow-forever-madam-swyndle-black-market.CPsmdQj6.jpg 97232e7f8a15b54b882fd1e13d187bc8f9453118
+_astro/2026-11-30-wow-forever-madam-swyndle-black-market.CPsmdQj6_Otk5K.webp 8466fb4cd64d5f0c3d90a1d6cae2967a87412a91
+_astro/2026-11-30-wow-forever-madam-swyndle-black-market.CPsmdQj6_Z13dg7b.webp 109de20b289b1ede978b545794dc7bf632ba9cc8
+_astro/2026-11-30-wow-forever-madam-swyndle-black-market.CPsmdQj6_Z1mT1mO.webp 0b7f816bcb4e361ea00ab9da0ed947bf75abe322
+_astro/2026-11-30-wow-forever-madam-swyndle-black-market.CPsmdQj6_yMBqg.webp 109de20b289b1ede978b545794dc7bf632ba9cc8
+_astro/2026-11-30-wow-forever-meeting-stone.hC6mwqOv.jpg e3a8fef7adffe5df8b8453a70beeb244e5c13e80
+_astro/2026-11-30-wow-forever-meeting-stone.hC6mwqOv_1G1r3w.webp 58f0008af7495a197389fe29293be6cb58dd611e
+_astro/2026-11-30-wow-forever-meeting-stone.hC6mwqOv_C2M5q.webp 9b2a1007924018aa6d13811a66f544e42975f8f0
+_astro/2026-11-30-wow-forever-meeting-stone.hC6mwqOv_dwKve.webp d5b5ea1fbaac482a4041ddc89398570a9a94e74e
+_astro/2026-11-30-wow-forever-meeting-stone.hC6mwqOv_nBsAV.webp 58f0008af7495a197389fe29293be6cb58dd611e
+_astro/2026-11-30-wow-forever-warlock-summon-network-map.BmOe82fR_9I4kK.webp 771e0a6a25f8d6a33ab4474d1c83f621944fe53e
 _astro/blackfathom-deeps-1.NId82qe6_2lLnEl.webp 6a210364d98b7c3028d6a2804a123df6df65cef5
 _astro/blackfathom-deeps-1.NId82qe6_ZtXws4.webp 33a739d88ee66d3140dc6334a49ef556576410e0
 _astro/blackfathom-deeps-1.NId82qe6_x9bLB.webp 64ea5fcb159ecfd3b70bae901ccd798ce742f30c
