@@ -56,6 +56,9 @@ _astro/2026-09-17-wow-forever-cinematic-hunter-and-bear.CnTrRdRs_Z85aOt.webp 6e8
 _astro/2026-09-17-wow-forever-cinematic-hunter-and-bear.CnTrRdRs_ZCNyaf.webp 20de23e068d04942378cc9f281eee941d74a200b
 _astro/2026-09-17-wow-forever-dustwallow-marsh.BE9qjWWy.jpg 7f29326b3de2314737b80bb2ce519b5b02f09ca5
 _astro/2026-09-17-wow-forever-dustwallow-marsh.BE9qjWWy_1WVGSz.webp fcb31493ac3a2c5f650908a7d4e9f05561a8eb67
+_astro/2026-09-17-wow-forever-dustwallow-marsh.BE9qjWWy_RD4n0.webp fafd50e2fba46e64c7e11f5d55e8d400bb337d9b
+_astro/2026-09-17-wow-forever-dustwallow-marsh.BE9qjWWy_Z1XinAj.webp dc78dc7d5f994f0f630be3217e3ec8748f043406
+_astro/2026-09-17-wow-forever-dustwallow-marsh.BE9qjWWy_Z1m52A2.webp e4d4ff1e2e31e49f89e7a493420c3ec1e6ea40aa
 _astro/2026-09-17-wow-forever-dustwallow-marsh.BE9qjWWy_Z20oYw7.webp 337c551c71065f15a6f075bc25951e026fe65ed9
 _astro/2026-09-17-wow-forever-dustwallow-marsh.BE9qjWWy_Z249iBE.webp 2ccc7e28b4d30ed797cc3e2bed65c50f863a3463
 _astro/2026-09-17-wow-forever-dustwallow-marsh.BE9qjWWy_Z8Is3Y.webp 337c551c71065f15a6f075bc25951e026fe65ed9
@@ -2338,6 +2341,24 @@ _astro/2026-11-30-wow-forever-meeting-stone.hC6mwqOv_C2M5q.webp 9b2a1007924018aa
 _astro/2026-11-30-wow-forever-meeting-stone.hC6mwqOv_dwKve.webp d5b5ea1fbaac482a4041ddc89398570a9a94e74e
 _astro/2026-11-30-wow-forever-meeting-stone.hC6mwqOv_nBsAV.webp 58f0008af7495a197389fe29293be6cb58dd611e
 _astro/2026-11-30-wow-forever-warlock-summon-network-map.BmOe82fR_9I4kK.webp 771e0a6a25f8d6a33ab4474d1c83f621944fe53e
+_astro/2026-12-01-wow-forever-anguished-highborne.CP2KeaJB_ZofPAp.webp 798bf00a50ff5836050e6497ea237b0d48ae593e
+_astro/2026-12-01-wow-forever-dire-condor.CFk95caz_Z1AebBV.webp f4620b634aeae999824f513234294a9c80d6b54e
+_astro/2026-12-01-wow-forever-forest-moss-creeper.BCUmt5gZ_Zsnb2G.webp 0bcd1bee308849582cff0faac67fec9c1d528bb6
+_astro/2026-12-01-wow-forever-mosshide-gnoll.Dk4TumKu_ZlnY3x.webp 880fbb8007ca9048cfc69ee5161b4097a13b608e
+_astro/2026-12-01-wow-forever-players-voice-vote.BxFkXQ_U.jpg 98a5e1edd4cd523e1e7e05255ac30773e7686ef3
+_astro/2026-12-01-wow-forever-players-voice-vote.BxFkXQ_U_Z1YGVTK.webp e896f972a00f643bcb9e8e4a3af96ba06032ede3
+_astro/2026-12-01-wow-forever-players-voice-vote.BxFkXQ_U_Z1gTSP1.webp 8781bc304077a52591ffbe22e5460a8e2883566f
+_astro/2026-12-01-wow-forever-players-voice-vote.BxFkXQ_U_ZDDJon.webp 5a83a6399c6b3911c7848f0b128b4222c8df48ee
+_astro/2026-12-01-wow-forever-players-voice-vote.BxFkXQ_U_Zs1k4c.webp d552ab7120939a06acef445354b68c7f988b39d0
+_astro/2026-12-01-wow-forever-players-voice-vote.BxFkXQ_U_jHoc.webp dac646d00a4fe22c3439d04fe9ab0de3e9e65905
+_astro/2026-12-01-wow-forever-players-voice-vote.BxFkXQ_U_qaX3e.webp e896f972a00f643bcb9e8e4a3af96ba06032ede3
+_astro/2026-12-01-wow-forever-ptr-battle-net-launcher.CknhJfZx_Zlx8Wk.webp 9549bd3faad09c156d69404b9a0123f62e50a162
+_astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C.jpg 924f2300463106e14323c5145b3c9ca378b3ce65
+_astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_1AAkkM.webp 0c179de2dd0556e1f8c0197c3bb28909501017bd
+_astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_Z24tKJO.webp d7a222b74e7c77b30092e417998ed80b15187689
+_astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_ZtAjGy.webp b25bf136e3e96d6afd9d88baaeb2dec3d94f8157
+_astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_xX8NR.webp d7a222b74e7c77b30092e417998ed80b15187689
+_astro/2026-12-01-wow-forever-winterfall-ursa.A6VsvCDp_13gXwW.webp d5b3d0d8beca5d7e2dcf6262b01f99807cec4700
 _astro/blackfathom-deeps-1.NId82qe6_2lLnEl.webp 6a210364d98b7c3028d6a2804a123df6df65cef5
 _astro/blackfathom-deeps-1.NId82qe6_ZtXws4.webp 33a739d88ee66d3140dc6334a49ef556576410e0
 _astro/blackfathom-deeps-1.NId82qe6_x9bLB.webp 64ea5fcb159ecfd3b70bae901ccd798ce742f30c
@@ -5441,6 +5462,7 @@ wh/inv_misc_food_162_fish_90.jpg 1a8fe8aaaa9cb57f5e0732e6c5b4e217461078ef
 wh/inv_misc_food_17.jpg a9e95c85500f8f64523d6f110e049474ccfb52e4
 wh/inv_misc_food_18.jpg a48e21182c91bf233f9ec589792a23167a017a6c
 wh/inv_misc_food_19.jpg 364ef20ed5832dfee6cbda0be725ad7b23afc507
+wh/inv_misc_food_24.jpg 2f69bb6fef95307d44c92726c0bca414ef611d04
 wh/inv_misc_food_26.jpg 14d5dbf0d85b6d1a0bf558f035d5bba94d19a38f
 wh/inv_misc_food_30.jpg 51e4b3a15ac6099d6469f5c113a9e509e588d6df
 wh/inv_misc_food_33.jpg 166268e580081debb4dc4d1482bbaf0a42f63f21
@@ -5494,6 +5516,7 @@ wh/inv_misc_food_legion_fighterchow.jpg c957ac4aaea128d85d65dda766b48a05d24f88b4
 wh/inv_misc_food_legion_gooslime_bottle.jpg 1b203746ca78e7917179a7f0031ea5992c681935
 wh/inv_misc_food_legion_saltpeppershank.jpg ad5b603b93e89ed3c5cd668b73e717ce8357aaf0
 wh/inv_misc_food_legion_spicedribroast.jpg 3e021ded2f2f41d041dc3d227e2fad623bad54a7
+wh/inv_misc_food_lunchbox_copper.jpg dcbe3e9166057a6335ee293c4303732961364c64
 wh/inv_misc_food_meat_cooked_01.jpg 095519e47aa2eace517b686e2095f04a7ab5ea4f
 wh/inv_misc_food_meat_cooked_03.jpg af236e5525c2ee60168e154121d2a24845c1a0de
 wh/inv_misc_food_meat_cooked_05.jpg 8694384981d562e7a70e59505709edfa4754c0b3
@@ -6658,6 +6681,7 @@ wh/inv_staff_19.jpg 52b1adc3f72400e3988ef06e0f6ba34aa90c5f8a
 wh/inv_staff_20.jpg f5ae9bff318c4fd9407ba1a637c67a71547712a5
 wh/inv_staff_21.jpg 12e4e8fbd429d7b7ac02788e7f574f1118728888
 wh/inv_staff_22.jpg 313b75d445099be6f181de5c4301713257a3cb3b
+wh/inv_staff_23.jpg 97a1f85c5a7544142bb67e566b8590f1bf660ad2
 wh/inv_staff_25.jpg f208348250d7d9eee21b6bb5c7f417fe10af41b7
 wh/inv_staff_27.jpg 05d8902509196d487757a0d8d49c4ff689cabb53
 wh/inv_staff_28.jpg e765e742a1ff70614ec80c22823933c33ab7fd73
@@ -7396,6 +7420,7 @@ wh/spell_nature_wispheal.jpg 883013a7e95d36e05d8e8204355356106dbcaddb
 wh/spell_nature_wispsplode.jpg ca06b24d91048e5d0164aa6558a6e4d7f6ceb694
 wh/spell_nature_wispsplodegreen.jpg 496d73e5d239e7549a8d06944adafdec7027d5fb
 wh/spell_necro_dischargenecroticcore.jpg afa1838a0225f9007047dbdd52900af13839a215
+wh/spell_sandstorm.jpg 37cfc648d36a58f819226b7091180769edbc0c67
 wh/spell_shadow_abominationexplosion.jpg 148c9d6a9c3236387e9b0d8c397678d4c5544b1b
 wh/spell_shadow_animatedead.jpg 380d78514d7e4f17c3190dbc1f6f8525c7b0a176
 wh/spell_shadow_antimagicshell.jpg 768a81c6a770a8b913d1a94372a638fc0de15491
@@ -7536,6 +7561,7 @@ wh/trade_alchemy_potiona3.jpg bc34aa65b86cd862afaea3cc4f5cfc5bd30a59ba
 wh/trade_alchemy_potiona5.jpg ff5d45c80f880f834788b2f84195cae58fc27057
 wh/trade_alchemy_potionb6.jpg 71852f137578f76c9d7d7d8e66836cf13562f986
 wh/trade_alchemy_potiond6.jpg daa3dd3f5d0128205ce2c4a295146538661bad5d
+wh/trade_archaeology_highbornesoulmirror.jpg 45572150837d401b2d1420ee5e8aaed8eb36b0a7
 wh/trade_archaeology_insect-in-amber.jpg ef6b3385eba7ba54805991f84b33341364627f26
 wh/trade_archaeology_mithrilnecklace.jpg 16848a8c7387a7de6ca7a5f7b0d2fed4629dd509
 wh/trade_archaeology_pendant-of-the-aqir.jpg 514ce59572c00340e65e154a16c6736a641cba3c
