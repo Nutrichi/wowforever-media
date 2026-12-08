@@ -507,7 +507,10 @@ _astro/2026-10-01-wow-forever-podcast-episode-2.zsWeGGKJ_ZHvdWh.webp c2f69040eeb
 _astro/2026-10-01-wow-forever-podcast-episode-2.zsWeGGKJ_ZuMSPF.webp c2250bf86ac4a24fc0469a346c1336dd507aa764
 _astro/2026-10-01-wow-forever-priest-talent-trees.CHY_F6xD.jpg 091af77b2e4526e8fc041ce344234d3bbf4eb282
 _astro/2026-10-01-wow-forever-priest-talent-trees.CHY_F6xD_1W9cpc.webp 4cb62793e51bc560560d8702db2550adf32dec74
+_astro/2026-10-01-wow-forever-priest-talent-trees.CHY_F6xD_1l9oyf.webp 1f89f694f37ecd48dc05e5f4656342956d49ce66
+_astro/2026-10-01-wow-forever-priest-talent-trees.CHY_F6xD_2ki602.webp d7fcc3d9e999aed4dc5dbe7bb7f032b0ccbb4655
 _astro/2026-10-01-wow-forever-priest-talent-trees.CHY_F6xD_Z1UzD1N.webp d705abf9627ed99b3de75e62a99e679a3e9f4cf4
+_astro/2026-10-01-wow-forever-priest-talent-trees.CHY_F6xD_Z1XqSB.webp 4cb62793e51bc560560d8702db2550adf32dec74
 _astro/2026-10-01-wow-forever-priest-talent-trees.CHY_F6xD_Z29OGrH.webp ab7208ac3965fc1492552c7bdbeed99bed15bbf3
 _astro/2026-10-01-wow-forever-priest-talent-trees.CHY_F6xD_Z29l5kk.webp 8fe695f8699f57f76b79bd08b29dfe9b973e5ed1
 _astro/2026-10-01-wow-forever-priest-talent-trees.CHY_F6xD_yyzqx.webp c9b724d728bd35dbb86602c23ed78c98e830cbfd
@@ -1013,7 +1016,12 @@ _astro/2026-10-07-wow-forever-darkspear-islands-header.Bbq_xUdV_24Lhcy.webp 9531
 _astro/2026-10-07-wow-forever-darkspear-islands-header.Bbq_xUdV_Z12Nv8Y.webp 16be401bdbee9d22e4a2400adb98de6bbabe9397
 _astro/2026-10-07-wow-forever-darkspear-islands-header.Bbq_xUdV_Z2hxO00.webp 653530f1c7d36d507a3d41951a89281e7f28a6ce
 _astro/2026-10-07-wow-forever-darkspear-islands-header.Bbq_xUdV_ZP1N0f.webp 18076cf4961722bb786574349a6cbdf45c065237
+_astro/2026-10-07-wow-forever-flight-paths-eastern-kingdoms.DjxZk_12.jpg 66c63d88bc9821628fc2e93080f8c58164e80b0e
 _astro/2026-10-07-wow-forever-flight-paths-eastern-kingdoms.DjxZk_12_8WdrY.webp 83d67bdba91d1a5d0d01953d83a6b34416831743
+_astro/2026-10-07-wow-forever-flight-paths-eastern-kingdoms.DjxZk_12_Z1qXLUk.webp fd9900023685f09cf60ce40cbb52680e5dfff6d1
+_astro/2026-10-07-wow-forever-flight-paths-eastern-kingdoms.DjxZk_12_ZhrxQ8.webp a05165600f43027cc382187cf46f79cc3d672b2f
+_astro/2026-10-07-wow-forever-flight-paths-eastern-kingdoms.DjxZk_12_nNxME.webp 83d67bdba91d1a5d0d01953d83a6b34416831743
+_astro/2026-10-07-wow-forever-flight-paths-eastern-kingdoms.DjxZk_12_oizmp.webp 769c630282140a9f2c90cac02785dc41bba53704
 _astro/2026-10-07-wow-forever-flight-paths-kalimdor.CFFPKUj3_1R6emT.webp 2e36c7a9b69121b15033ca4c4ecd389daa5fbf1c
 _astro/2026-10-07-wow-forever-ironforge-crowd.CQCGKO8y.jpg b8a28b9a719c1648f5c8a3855078414a7c5cd0f8
 _astro/2026-10-07-wow-forever-ironforge-crowd.CQCGKO8y_18vdj6.webp e3abc1f69df0f41105bd97084ea5197bc68fb3f8
