@@ -2521,6 +2521,12 @@ _astro/2026-12-09-wow-forever-purple-campfire.C1BBvJkw_RFgJV.webp 74c957a8d16bd2
 _astro/2026-12-09-wow-forever-purple-campfire.C1BBvJkw_Z2oaJMt.webp 8375be63cd4fd030d70a9cb3215fa8e41cd517cc
 _astro/2026-12-09-wow-forever-toy-box-without-violet-dust.08jOEt7y_Z1MyQ9m.webp c7aa6de679c341f20e9064a2a1652bd9f2e6ca99
 _astro/2026-12-09-wow-forever-werg-thickblade-stormshroud-pants.CfDZ-fO3_Z1Aa1KJ.webp ffb55b0f1f1fb7733fe436d6c15f399c23367e59
+_astro/2026-12-10-wow-forever-barrow-deeps-map-de.CFnb0L6b_10j14C.webp e50e89a4308f46d73cae489c4b952c4a29730bca
+_astro/2026-12-10-wow-forever-barrow-deeps-map-en.Djw-6FY2_Z2nFNMo.webp dd70c219798cc48fa7c1e1e2b32679e1c1ed057b
+_astro/2026-12-10-wow-forever-barrow-deeps-map-es.X-wRmLaE_17axvC.webp b8ac291d35e2321a509dbdb534120234458b2d17
+_astro/2026-12-10-wow-forever-barrow-deeps-map-fr.CfZ1IZpU_Z2vsmdz.webp c52f657d3b693dbc47cbc43d8f4c03bd629a6c53
+_astro/2026-12-10-wow-forever-barrow-deeps-map-it.BQagKc-y_1WlRLv.webp 1a3530ec4265a28d3ffed0d2568e533e93a70ee8
+_astro/2026-12-10-wow-forever-barrow-deeps-map-nl.JM8qT219_2lHlkO.webp a02fdb2a8e9d90d237fb147cbecba86352db2038
 _astro/blackfathom-deeps-1.NId82qe6_2lLnEl.webp 6a210364d98b7c3028d6a2804a123df6df65cef5
 _astro/blackfathom-deeps-1.NId82qe6_ZtXws4.webp 33a739d88ee66d3140dc6334a49ef556576410e0
 _astro/blackfathom-deeps-1.NId82qe6_x9bLB.webp 64ea5fcb159ecfd3b70bae901ccd798ce742f30c
