@@ -1751,7 +1751,11 @@ _astro/2026-10-21-wow-forever-raids-barrow-deeps-ice-cave.AdYneI7r_Z22GbWE.webp 
 _astro/2026-10-21-wow-forever-raids-barrow-deeps-ice-cave.AdYneI7r_Z95Fo4.webp 457ce6e004ea7398264f6603bd137156495f4348
 _astro/2026-10-21-wow-forever-raids-barrow-deeps-ice-cave.AdYneI7r_pKTEI.webp 9bc4d6cc02e9854971044266a1228e6eacc66502
 _astro/2026-10-21-wow-forever-raids-barrow-deeps-mushrooms.BNF5NiKH_Zjh1LY.webp b25d5f3d2a084bbef4a939e00970b35bf82a0163
+_astro/2026-10-21-wow-forever-raids-barrow-deeps-webs.CSHBTRCy.jpg 4cdc6e2ff2d378ea76ea68cc97422fbfa7da3a42
+_astro/2026-10-21-wow-forever-raids-barrow-deeps-webs.CSHBTRCy_16Wch8.webp eaee23461892e7c508a43428a1ca677c0289c473
+_astro/2026-10-21-wow-forever-raids-barrow-deeps-webs.CSHBTRCy_1JfQ1d.webp 6ea0c6825cf4caf7f88379024c85157ffc0dae76
 _astro/2026-10-21-wow-forever-raids-barrow-deeps-webs.CSHBTRCy_Z11rnve.webp 288d8fea39883e427ba94045a951eb788c4fb10a
+_astro/2026-10-21-wow-forever-raids-barrow-deeps-webs.CSHBTRCy_wWQ5l.webp 288d8fea39883e427ba94045a951eb788c4fb10a
 _astro/2026-10-21-wow-forever-raids-header.DkixxupQ.jpg 857f628bbac9bd16209752e415d7c7fa3d272104
 _astro/2026-10-21-wow-forever-raids-header.DkixxupQ_1nQjgW.webp 34c78ff6c5c2fd17066c6cf42415301e3ac97316
 _astro/2026-10-21-wow-forever-raids-header.DkixxupQ_Z14dNsM.webp f08f2fed161199382e1a8c6f2e4a94c317054765
@@ -3164,6 +3168,7 @@ wh/6893244.jpg d067babc7fe0b82082af435b190f12dd0281f359
 wh/6893245.jpg 1e1cb46ddd2a4de0a0bdd7d0d0c36664ac73ec69
 wh/6893247.jpg 8ec5f17f116b19fbc8353bc6880ab33269d393cc
 wh/7889090.jpg 83ec54b2cee88b76d1d978fbc798f0dbd83ae57f
+wh/7967614.jpg 1ae5cf542f0a79a9f837e708c9afdb701dd40bd4
 wh/8101155.jpg c959f540ffe25afee28fd7086f07548d4d69ddd2
 wh/8119728.jpg a239e86a1ebf22ff2c951a7d4d6af547f94d7608
 wh/8188276.jpg ea1cb82777de826667ce4798ce8e661f71eaf7a6
@@ -4040,6 +4045,7 @@ wh/inv_camelot_camping_campbenefits.jpg 9ccdd3aaee3afb26b2f539e2acd37d1eae50f081
 wh/inv_camelot_camping_campfirenearby.jpg 36ea8fbe8c844f2147adae9bb85913b1e8c2c682
 wh/inv_camelot_camping_welcomingcampfire.jpg 0ebef662acc39bdd3b2fcdcfd9242271e5e78b66
 wh/inv_cape_firelands_fireset_d_01.jpg dc259647d992ecdf07c5a83c16fcb42d4840c59d
+wh/inv_cape_mail_raidshamanhyjalc60_d_01.jpg c124151b860f8d74b97359fdcb1ac1f01a3fee58
 wh/inv_cape_pandaria_cranehealer_d_02.jpg 8a0655e9bab7cf6cafefd29b016643f66428c661
 wh/inv_cape_pandaria_d_01.jpg d0fe40ccd6ea532b168704cf70a128e246ab77d2
 wh/inv_cape_pandaria_d_02.jpg 77134dbb0219b5bf43521d4545238a7dc6c2f3df
@@ -4483,6 +4489,7 @@ wh/inv_gauntlets_63.jpg 974613449cc3c1cc25587731e1ec843e1d253816
 wh/inv_gauntlets_64.jpg c0dc2420abdb9dc6d4519729090988995727c0df
 wh/inv_gauntlets_65.jpg 256c7e54fdb41c1264797852aae35b0acb2ddad9
 wh/inv_gauntlets_66.jpg 6526cf8db623b808753314a1af6cba40b02e3c65
+wh/inv_gauntlets_70.jpg 7473121982d7b473e83eda16426a50f82233070f
 wh/inv_gauntlets_71.jpg 50158cbfd942f5f7f88783396487bed32b46e998
 wh/inv_gauntlets_73.jpg bdba2cd240ec2bfc91f9ee8b04463fab85e5b3b9
 wh/inv_gauntlets_75.jpg b7b245234bc6d73854b84dee7a61eb1b74cf9795
@@ -4738,6 +4745,7 @@ wh/inv_helmet_52.jpg 01b178c7552cae17170db88f79b316b5871a105d
 wh/inv_helmet_53.jpg d31ea846b5186b75f42262e786c847e060f45908
 wh/inv_helmet_54.jpg 4b262108e42bc789a22afa36a0a77cfc53fed813
 wh/inv_helmet_55.jpg 03c6b00b34602da946b7d13315277d6e2b221b92
+wh/inv_helmet_56.jpg e611e97f412dd8c29a34e2c591baac80d1d9d9f5
 wh/inv_helmet_57.jpg 56fe93211c9a057248690bff954a41374ae55c1e
 wh/inv_helmet_58.jpg c605d34a2fb747a35b0b2e083c285d1bda0e1fd3
 wh/inv_helmet_59.jpg ed7a175ee561f00ea3d86383a5267c9c1d0fc952
@@ -6632,6 +6640,7 @@ wh/inv_shirt_12.jpg 0a0723bcfe8f150396456b2ffe875e95e66818ec
 wh/inv_shirt_13.jpg 46ee390405672453284ce8345ebef0fdf0f8257e
 wh/inv_shirt_14.jpg fe8d56671a7ed5e7e711a09fbbb055b6497dec53
 wh/inv_shirt_16.jpg a3d194cf1c2fd93ffebc710235e4c6117366dee8
+wh/inv_shirt_17.jpg 216a47a854f5e9fd48e6babfa8fc2ddf43e820d8
 wh/inv_shirt_black_01.jpg 6744edcabc63838508f1fda316ef9c38f3e43371
 wh/inv_shirt_blue_01.jpg 38d7d49bdf8d9ad6754ae0d04bc0785ff56e1b46
 wh/inv_shirt_green_01.jpg 278bcf98b578887d9bd33c0f78f290e8cef1788a
@@ -7061,6 +7070,7 @@ wh/inv_wand_1h_deathwingraid_d_01.jpg 94f760e423c8e7700cb355f1ec3928c7ee33de87
 wh/inv_wand_1h_firelandsraid_d_01.jpg 95f2f8f8009663fa4868a49aa3c12b42d00ef3df
 wh/inv_wand_1h_firelandsraid_d_02.jpg 2bc4665422b40de7084340465db2a2ffdd79a4c2
 wh/inv_wand_1h_orgrimmarraid_d_01.jpg 399a30fde20df0af7054cdc08349790e2ee13cc1
+wh/inv_wand_1h_raidhyjalc60_d_01.jpg 3b82076c4c5fba5f9bb1b02e50a4417f68e7ddba
 wh/inv_wand_1h_stratholme_d_01.jpg 9de0d4ad67438980c6907dcb3c86d44eb446c3fe
 wh/inv_wand_1h_stratholme_d_02.jpg aa3c37ed4be338f3d9ac623dab4ce187e4864868
 wh/inv_wand_1h_thunderisleraid_d_01.jpg 279d6a7802a707dd56530cb763657a309d2bf00c
