@@ -2458,10 +2458,13 @@ _astro/2026-12-03-wow-forever-podcast-episode-9.DtvRCQms_Z1ijKtF.webp 11279ac6a8
 _astro/2026-12-03-wow-forever-podcast-episode-9.DtvRCQms_Z2sLfox.webp 8caa90cccf39b1e4e840cdca3d3e6981f2878a45
 _astro/2026-12-03-wow-forever-podcast-episode-9.DtvRCQms_ZnnKnN.webp dfefb3f7623db03834e2a79f7a5853c5017dc475
 _astro/2026-12-03-wow-forever-raids-go-live.DfUZmL0y.jpg e4bc6def2011318173b690aa39609b526d21c8c6
+_astro/2026-12-03-wow-forever-raids-go-live.DfUZmL0y_1Fl9hG.webp db6e296dca8bdc31943f51a87e82ae1c98301b06
 _astro/2026-12-03-wow-forever-raids-go-live.DfUZmL0y_2cywUG.webp 34c78ff6c5c2fd17066c6cf42415301e3ac97316
 _astro/2026-12-03-wow-forever-raids-go-live.DfUZmL0y_3pyUy.webp f08f2fed161199382e1a8c6f2e4a94c317054765
 _astro/2026-12-03-wow-forever-raids-go-live.DfUZmL0y_VcXFS.webp 34c78ff6c5c2fd17066c6cf42415301e3ac97316
 _astro/2026-12-03-wow-forever-raids-go-live.DfUZmL0y_Z2c4Db9.webp dcf2a8644d68b4a5611421034f0281c5c5fad4b0
+_astro/2026-12-03-wow-forever-raids-go-live.DfUZmL0y_Z2cYRox.webp edc3b42ddbacb6447a11f9133a5994f78a7c344b
+_astro/2026-12-03-wow-forever-raids-go-live.DfUZmL0y_Z8KY7l.webp 303592f8cf021d22e4803ee69f262999787d83d1
 _astro/2026-12-03-wow-forever-taldramir-staff.fW-cqicH.jpg ae666997964f0fcec0099ea26ef645dc0d19455d
 _astro/2026-12-03-wow-forever-taldramir-staff.fW-cqicH_173hNj.webp ee1a38786682e845783db7b2122cc9b6b4eac3e6
 _astro/2026-12-03-wow-forever-taldramir-staff.fW-cqicH_1lm535.webp 6131dd352e9ec391ff9908ea3e7dd61431e2b49e
@@ -3186,6 +3189,7 @@ wh/6893244.jpg d067babc7fe0b82082af435b190f12dd0281f359
 wh/6893245.jpg 1e1cb46ddd2a4de0a0bdd7d0d0c36664ac73ec69
 wh/6893247.jpg 8ec5f17f116b19fbc8353bc6880ab33269d393cc
 wh/7889090.jpg 83ec54b2cee88b76d1d978fbc798f0dbd83ae57f
+wh/7957679.jpg 26485dbccca8eb6e9d21d7dae4adfbdd554c6687
 wh/7967614.jpg 1ae5cf542f0a79a9f837e708c9afdb701dd40bd4
 wh/8101155.jpg c959f540ffe25afee28fd7086f07548d4d69ddd2
 wh/8119728.jpg a239e86a1ebf22ff2c951a7d4d6af547f94d7608
