@@ -7843,3 +7843,4 @@ wh/ui_profession_leatherworking.jpg 8aba24a74552de116cdc68bd10feb85c61b6e735
 wh/warlock_curse_shadow.jpg 92d881874b2747109437ba16ff6d8c391cd7d5e9
 wh/wow_token01.jpg f8ff36752be767045d84de3d142b0cf2cfd84218
 wh/xpbonus_icon.jpg 93b5665b35c6ca7db8ef16d2dc97b176e0b972fb
+you/are/awesome/druid.pdf 89ac9eb58ba826a68d64516796e8e4d519f13133
