@@ -1564,11 +1564,14 @@ _astro/2026-10-20-wow-forever-kroldok-stronghold-gate.CcLuUKwc_2priss.webp 9050c
 _astro/2026-10-20-wow-forever-kroldok-stronghold-gate.CcLuUKwc_ZMvsba.webp 3f08a6253054efa251c703500d7fe6211fa099b6
 _astro/2026-10-20-wow-forever-ruins-of-lordaeron-abomination.CJSdnUah_Z2siwHu.webp 59ddc7610d786aead7c48fc43595ff75df46645b
 _astro/2026-10-20-wow-forever-shapers-terrace-entrance.GLNuFgwA.jpg 9dabca10e7963ed89def2db2af18ec9680d07388
+_astro/2026-10-20-wow-forever-shapers-terrace-entrance.GLNuFgwA_1cgJHK.webp 1ee41765dc4576c50bbbe89101965a5620d332a5
 _astro/2026-10-20-wow-forever-shapers-terrace-entrance.GLNuFgwA_23LlIl.webp 24274a99495c455642c49904acc0d8768d02409a
 _astro/2026-10-20-wow-forever-shapers-terrace-entrance.GLNuFgwA_2h9knk.webp 7ca85b590f70bb4bf5129b83275ef12eb6faad2d
 _astro/2026-10-20-wow-forever-shapers-terrace-entrance.GLNuFgwA_U0cke.webp 59b513b6baf68e8424eb1634131c6ce37068d921
+_astro/2026-10-20-wow-forever-shapers-terrace-entrance.GLNuFgwA_Z1ir0dq.webp 59b513b6baf68e8424eb1634131c6ce37068d921
 _astro/2026-10-20-wow-forever-shapers-terrace-entrance.GLNuFgwA_Z4alkY.webp c57b96aeb44b6d025db9833515b5b536ffbda342
 _astro/2026-10-20-wow-forever-shapers-terrace-entrance.GLNuFgwA_ZrxJJA.webp b327283967b4eabc9ddd545ce3c9eaa10947b486
+_astro/2026-10-20-wow-forever-shapers-terrace-entrance.GLNuFgwA_kL8Ha.webp 1c7b6816629a9fd1e31ea8cc7f23793b6ca2c7fb
 _astro/2026-10-20-wow-forever-zephras-isle-aamelias-farm.CGLnDxq2_ZzMfPX.webp e4d90e8d28fdaaa65d3549c1b4448e0a04227580
 _astro/2026-10-20-wow-forever-zephras-isle-aanders.DrfCIwO5_Z1FXH71.webp 86ad44f5368cb089621fc24eb3925e34ad1c4a76
 _astro/2026-10-20-wow-forever-zephras-isle-abandoned-belongings.CjUcaD9L_UOLQM.webp 591a3956e627ff51c668fa1b86a9ef827b59cd2d
@@ -2103,9 +2106,14 @@ _astro/2026-10-31-wow-forever-beta-numbers.DTQjZ29A_Z2a0bxD.webp 7a9469127145208
 _astro/2026-10-31-wow-forever-beta-numbers.DTQjZ29A_ZL4XLh.webp f8cdf97ef6106413f7c25655a5d73b89b3eb1ad0
 _astro/2026-10-31-wow-forever-dun-morogh-snow.DYtZbFw6.jpg 8311c85ab6cbd043122ad75c04d8338ce023fe38
 _astro/2026-10-31-wow-forever-dun-morogh-snow.DYtZbFw6_19ibzE.webp 1e2a41d8b2f15e57c79a2c69b8db71aa74151075
+_astro/2026-10-31-wow-forever-dun-morogh-snow.DYtZbFw6_1ll6T2.webp 702df48f837112327c850ebc4624ca112c68de64
+_astro/2026-10-31-wow-forever-dun-morogh-snow.DYtZbFw6_1n2k9Q.webp 90f59fb2fe081a3b2090bf7906147ba026c46188
 _astro/2026-10-31-wow-forever-dun-morogh-snow.DYtZbFw6_Z1NIvMz.webp 0bfc4232deba6df6440db6c1c4f93d64427caf4f
+_astro/2026-10-31-wow-forever-dun-morogh-snow.DYtZbFw6_Z2uaXiN.webp 37bcd5c986ee70ef474ce05b17f441d1cb147b55
+_astro/2026-10-31-wow-forever-dun-morogh-snow.DYtZbFw6_ZOkvu0.webp f1355329be9e4be1af9d857e14a3824468645d8b
 _astro/2026-10-31-wow-forever-dun-morogh-snow.DYtZbFw6_ZWD4Ya.webp a383113eb3c681cb4db7403dc9fd234ed02b318b
 _astro/2026-10-31-wow-forever-dun-morogh-snow.DYtZbFw6_ZraCv2.webp bf68ff156a856dbd51e13f5701accadb90191683
+_astro/2026-10-31-wow-forever-dun-morogh-snow.DYtZbFw6_m6tcg.webp a4fd0601761d99d02fc39df1a1ae6599cddbc7db
 _astro/2026-10-31-wow-forever-dun-morogh-snow.DYtZbFw6_tH4iQ.webp a383113eb3c681cb4db7403dc9fd234ed02b318b
 _astro/2026-10-31-wow-forever-podcast-episode-6.CZK9ujDS.jpg 6b6a47c264278d97c274f58d559f018d28359a12
 _astro/2026-10-31-wow-forever-podcast-episode-6.CZK9ujDS_Z1QGbvA.webp f5b8b14cd7f018a8bc83f74a5d7d7462737a0b5d
@@ -4498,6 +4506,7 @@ wh/inv_firearm_2h_rifle_thunderisleraid_d_01.jpg 0f40306b5f4ddfc86227d9386bea38a
 wh/inv_fishingchair.jpg 5081dbbfb47a85af7abb939f9cc9c2caaf8241aa
 wh/inv_fishingpole_01.jpg ee1e9c9efaf0adfdb30fc284db805ca8fe365483
 wh/inv_fishingpole_02.jpg 3e70aaf117ddec842e89fb52fe451f0fbb579d19
+wh/inv_food_christmasfruitcake_01.jpg cd9f9e7430d379106b4631a1264d98c51ef06f6a
 wh/inv_frog2_blue.jpg 0bb5e68212d2f7b7e745c65b7cadfbc2069e319a
 wh/inv_frog2_green.jpg d790badadf0cb7aad632fab9f24155f2e9c8f424
 wh/inv_garrison_blueprints3.jpg 3fbc6d5a3b1e2f5f10704399f4b91576763d45d8
@@ -4830,6 +4839,8 @@ wh/inv_helmet_61.jpg fbf89d2d5013d72c3e21b9a13835ec22a3711e40
 wh/inv_helmet_62.jpg f4d6a9b81397e4e1f73ac1e8299d60612eaeecb1
 wh/inv_helmet_63.jpg d77e56d8fd0373ec61bf7588594fcff2342579e2
 wh/inv_helmet_66.jpg 6a50859122085ac4955457da1c4e2cd2347fe5b4
+wh/inv_helmet_67.jpg e6d48894e198549bac1ba5ac664967c81d9f9153
+wh/inv_helmet_68.jpg 005a6c7c9b99143f68d2b3fbe9b2e706af103ce4
 wh/inv_helmet_69.jpg 231f8d588d2f35353d7ac147cef8dd3ec1131f47
 wh/inv_helmet_70.jpg cbaffb8c49eefe449d3033fed624b42cbce988b7
 wh/inv_helmet_71.jpg 34b672e495862915402b334f5bb6e75d720ce116
@@ -4876,7 +4887,11 @@ wh/inv_helmet_robe_raidpriest_j_01.jpg ce2d7ceb21e228ea223faf027c7a2d63e6868aa0
 wh/inv_helmet_robe_raidwarlock_k_01.jpg c0b899027fd220f77b9f8c8715b9b8e1d9d07313
 wh/inv_herbalism_70_nightmaredreamleaf.jpg ea8f65008dbbaf10425638c22eff371068fd9dd0
 wh/inv_holiday_christmas_present_01.jpg ef57b9593ba666cddcbdfc6155463437a37c82a7
+wh/inv_holiday_christmas_present_02.jpg 4565682455c172e0bda7f221be5d0fcad31167a7
 wh/inv_holiday_christmas_present_03.jpg f7ded13595a6e5e45ab5521a89fcb20ff073125f
+wh/inv_holiday_christmas_wrapping_01.jpg 51cb2eda056cb71f6bab9559d7c79e52d7f2305c
+wh/inv_holiday_christmas_wrapping_02.jpg 5b4fb9b589a3ce571b35dc6df8d5c07d583a6c0d
+wh/inv_holiday_christmas_wrapping_03.jpg 0c52578a92c356847bfffba1e8148f6525a02ef1
 wh/inv_holiday_tow_spicebandage.jpg d969fa709f05e0252c3a502a0a35178449bb26ec
 wh/inv_icon_feather03c.jpg ab57543d528a28cea9a78d582bba59e30ed4b9a1
 wh/inv_ingot_01.jpg 7bcaafa9b8f722b8fd3e3bb86499cd46ec78d862
@@ -5722,6 +5737,7 @@ wh/inv_misc_food_54.jpg 2124dbc5191de224cd77bd48f2631053d46612e3
 wh/inv_misc_food_55.jpg 5558f71d0f89a2d36396fdf63975d8bb3f4675c7
 wh/inv_misc_food_59.jpg 5dc86215ea7e3e8ec2a37d41453c86b6d9d6e043
 wh/inv_misc_food_60.jpg 707e4db10517bd569781fd44673d1bb26516b789
+wh/inv_misc_food_61.jpg 1760f4ed5111806d5b384dd69d4accf991a3bdf3
 wh/inv_misc_food_62.jpg 3909280d9cc79f4bd6a14f8476e82c24bf3be70f
 wh/inv_misc_food_63.jpg 0ba95402f505b1e610100135cf094b7c94b0af40
 wh/inv_misc_food_64.jpg 703419e715609879fab6d612e0d7dd7bf8247039
@@ -6894,6 +6910,7 @@ wh/inv_shoulder_robe_raidwarlock_k_01.jpg ac9ec0e08d60893fbf4bca626396f32f97d4f3
 wh/inv_shoulders_leather_raidrogue_j_01.jpg fe78fb490030029a74d3c11b261cd664d364a55b
 wh/inv_shoulders_mail_warfrontsforsaken_d_01.jpg a23f6e3a936f589ed2e52afbdacfe3e7ec2d9e7d
 wh/inv_shoulders_plate_raidwarrior_l_01.jpg 276bbb2e6f783f45f478741eb1f3cce8a0a2a5ee
+wh/inv_sigil_freya.jpg 43a2e40e548cf41b75721130e1dc2500ff0b38d6
 wh/inv_sigil_hodir.jpg de003d77b1d8214ac79d72d44cb3f6cda024b65f
 wh/inv_sigil_mimiron.jpg bc18443681ed8abc24d090feacff09e1df0d1a77
 wh/inv_skeletonspinepet_bone.jpg 2aad606d757d0c6997a49e04d5a68c3e8f567154
