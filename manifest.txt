@@ -128,6 +128,7 @@ _astro/2026-09-21-wow-forever-ruleset-hero.Bbl8khXV_Z1PqAVU.webp 85e98fdb7dfe9f8
 _astro/2026-09-21-wow-forever-ruleset-hero.Bbl8khXV_Z2bIi20.webp 503ad05a1f0285d060837267693f8c2cd9536202
 _astro/2026-09-21-wow-forever-ruleset-hero.Bbl8khXV_Z2njPmY.webp 37794d52b6284f296f30dd01d69a88ff01627aa9
 _astro/2026-09-21-wow-forever-ruleset-hero.Bbl8khXV_ZVDa9R.webp 91c1179ffc781163f3eaa33e75ebb1125c8f13d1
+_astro/2026-09-21-wow-forever-ruleset-hero.Bbl8khXV_fbwhl.webp 5d32d666b9b9354a84ed2681a31af7864f16a30a
 _astro/2026-09-21-wow-forever-ruleset-hero.Bbl8khXV_rn5kf.webp bbbb9a1c94a78df7d8d58b89c8f9c3437d62c4cb
 _astro/2026-09-21-wow-forever-ruleset-selection.CkJBzkfX_5z6VJ.webp 53f71d130274ec616f0de846bcd22f6c67c4f427
 _astro/2026-09-21-wow-forever-tooltip-attack-power.BcoPLxfN_278Dam.webp 5867ae4b314e1319e9d7a37722f343d28f5c9cce
