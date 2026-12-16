@@ -130,7 +130,16 @@ _astro/2026-09-21-wow-forever-ruleset-hero.Bbl8khXV_Z2njPmY.webp 37794d52b6284f2
 _astro/2026-09-21-wow-forever-ruleset-hero.Bbl8khXV_ZVDa9R.webp 91c1179ffc781163f3eaa33e75ebb1125c8f13d1
 _astro/2026-09-21-wow-forever-ruleset-hero.Bbl8khXV_fbwhl.webp 5d32d666b9b9354a84ed2681a31af7864f16a30a
 _astro/2026-09-21-wow-forever-ruleset-hero.Bbl8khXV_rn5kf.webp bbbb9a1c94a78df7d8d58b89c8f9c3437d62c4cb
+_astro/2026-09-21-wow-forever-ruleset-selection.CkJBzkfX.png 1a570360d9253ff993f00c66822099d0c1e13c2e
+_astro/2026-09-21-wow-forever-ruleset-selection.CkJBzkfX_5v2K3.webp ede6f5b42a430ca793cab1d3b1e66be22590364c
 _astro/2026-09-21-wow-forever-ruleset-selection.CkJBzkfX_5z6VJ.webp 53f71d130274ec616f0de846bcd22f6c67c4f427
+_astro/2026-09-21-wow-forever-ruleset-selection.CkJBzkfX_Z1hN6BV.webp 8d8f44ab5379ffe18045edb65ae87d718a66430a
+_astro/2026-09-21-wow-forever-ruleset-selection.CkJBzkfX_Z2ekd1B.webp 438ae1dd82d2254c7c58cab247e4339d5a82201d
+_astro/2026-09-21-wow-forever-ruleset-selection.CkJBzkfX_Z2i0urC.webp d8164e334be16f1e975d525e332bc68988c83b1e
+_astro/2026-09-21-wow-forever-ruleset-selection.CkJBzkfX_Zk7dVb.webp 53f71d130274ec616f0de846bcd22f6c67c4f427
+_astro/2026-09-21-wow-forever-ruleset-selection.CkJBzkfX_Zlh0dg.webp 19651402ef68d0ea9399ce00137250ed53dd7126
+_astro/2026-09-21-wow-forever-ruleset-selection.CkJBzkfX_c377M.webp 8347bd4e9c416dcdc69db9c523bd49200c9a175e
+_astro/2026-09-21-wow-forever-ruleset-selection.CkJBzkfX_ekRpR.webp b0164436ef6f721be582d0ed2dc8a224e6b64741
 _astro/2026-09-21-wow-forever-tooltip-attack-power.BcoPLxfN_278Dam.webp 5867ae4b314e1319e9d7a37722f343d28f5c9cce
 _astro/2026-09-21-wow-forever-tooltip-critical-strike.2XHZohUp_Z11z7CW.webp fed1d1f91a1b6cf45deb7b52173e5414a66f9fe1
 _astro/2026-09-21-wow-forever-tooltip-defense.Be-1j4LW_TTUWc.webp aab4c4c60f29434fea1a4f80ffccc5721622634c
