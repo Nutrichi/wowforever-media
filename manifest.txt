@@ -143,6 +143,7 @@ _astro/2026-09-21-wow-forever-village-in-the-mist.B-i86Gnx_ZYvETE.webp 67e7df003
 _astro/2026-09-21-wow-forever-village-in-the-mist.B-i86Gnx_ZusrXx.webp 549e8a9295443b856a93159dc9e3c8f793ec5115
 _astro/2026-09-22-wow-forever-cozy-sleeping-bag.BgmPG2Yc.jpg c3edf1b04b1d6d47f5b96d53d53282b051e68141
 _astro/2026-09-22-wow-forever-cozy-sleeping-bag.BgmPG2Yc_10JOp0.webp f0945c69c8c9f418e0079a548eb70b750b146f8a
+_astro/2026-09-22-wow-forever-cozy-sleeping-bag.BgmPG2Yc_1SsHF8.webp c3f495eb328355e910d655363ab86f161c7fde85
 _astro/2026-09-22-wow-forever-cozy-sleeping-bag.BgmPG2Yc_1Wxam9.webp b9e557dedb1fd08f690a1b9204fffb91796c478a
 _astro/2026-09-22-wow-forever-cozy-sleeping-bag.BgmPG2Yc_1sOWuQ.webp a5075538f69ececa63a65033f1e49defcd399bda
 _astro/2026-09-22-wow-forever-cozy-sleeping-bag.BgmPG2Yc_Z14CEAJ.webp 119fb7f1c6620ab98b09699a283d2d3c9fe59c4a
@@ -3231,6 +3232,8 @@ wh/8408196.jpg f0371525da55e777496c94a4d5365f3a07c88bc8
 wh/8422168.jpg 5a1d33390a83d4b4f5d529f3b52406474f42a32f
 wh/8426877.jpg a8a150d8718c682d164ed3d123a8aa174aea204d
 wh/8517112.jpg 721eeb649f138d945186c7137c7bdc3abe06f73c
+wh/8615142.jpg a8a150d8718c682d164ed3d123a8aa174aea204d
+wh/8648286.jpg 721eeb649f138d945186c7137c7bdc3abe06f73c
 wh/874857.jpg 4eba174b98e6f29fa29c41abb7d1fb65fe5c6a4d
 wh/ability_ambush.jpg 25207f020418e7f1f7f8cc56b80d8723cae20d0e
 wh/ability_backstab.jpg b11f64bcac9e1558da28cc6a1030d88f846ff923
