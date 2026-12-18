@@ -2575,6 +2575,15 @@ _astro/2026-12-11-wow-forever-podcast-episode-10.CgizTFc-_Z17DBS7.webp 15d8edf18
 _astro/2026-12-11-wow-forever-podcast-episode-10.CgizTFc-_Z2ttsMM.webp 8362476e39ab2a43489b6d5455b57655eba7dd30
 _astro/2026-12-11-wow-forever-podcast-episode-10.CgizTFc-_Zkex16.webp f2a1aaeb680f0c8fa7a16f18949b6a1542a32be1
 _astro/2026-12-16-wow-forever-ptr-streamer-options.DEyXgC8-_IHvgg.webp 9c4748196eb6c0a17c8b5dbd7f2c307fdd47a216
+_astro/2026-12-18-wow-forever-darkened-glaive-quest.BrXZl03u_Z4u12p.webp d3b1fab03a72b886f0eac82c4a1eb2625fbd7a9e
+_astro/2026-12-18-wow-forever-lydros-glaive.C5scm8qb_28H0f.webp 0d47d1766373f904b728052eb6a59778d1b1e647
+_astro/2026-12-18-wow-forever-maerion-darkened-glaive.C5eSnfGY_ZKmNkQ.webp 5dff570e1eb00ee667c4c896e52c51ae1ca13b66
+_astro/2026-12-18-wow-forever-maerion-glaive.BFeelx2z_Z1VdWvi.webp ad02b065318c2cbb402c5385d995647ba8d206fb
+_astro/2026-12-18-wow-forever-professions-video.CTvuh2M6.jpg 8dc14e01d8e69e938e680021b62b52dc3123ea70
+_astro/2026-12-18-wow-forever-professions-video.CTvuh2M6_Dm2tT.webp d274a5931c5eb235a9e75f2e326f0a510ce61d62
+_astro/2026-12-18-wow-forever-professions-video.CTvuh2M6_JQ6tX.webp 42d49b4c4c42e634b99c16b42f71c0046c2bcd9d
+_astro/2026-12-18-wow-forever-professions-video.CTvuh2M6_Z1hSpmH.webp 42d49b4c4c42e634b99c16b42f71c0046c2bcd9d
+_astro/2026-12-18-wow-forever-professions-video.CTvuh2M6_Z2lrBji.webp 05b3352dc86687ad7f3ae3a23feb62a4a864f6af
 _astro/blackfathom-deeps-1.NId82qe6_2lLnEl.webp 6a210364d98b7c3028d6a2804a123df6df65cef5
 _astro/blackfathom-deeps-1.NId82qe6_ZtXws4.webp 33a739d88ee66d3140dc6334a49ef556576410e0
 _astro/blackfathom-deeps-1.NId82qe6_x9bLB.webp 64ea5fcb159ecfd3b70bae901ccd798ce742f30c
@@ -3234,6 +3243,7 @@ wh/6893244.jpg d067babc7fe0b82082af435b190f12dd0281f359
 wh/6893245.jpg 1e1cb46ddd2a4de0a0bdd7d0d0c36664ac73ec69
 wh/6893247.jpg 8ec5f17f116b19fbc8353bc6880ab33269d393cc
 wh/7889090.jpg 83ec54b2cee88b76d1d978fbc798f0dbd83ae57f
+wh/7949972.jpg 6fd09fb004281c293defe4107748260a80e5e80f
 wh/7957679.jpg 26485dbccca8eb6e9d21d7dae4adfbdd554c6687
 wh/7967614.jpg 1ae5cf542f0a79a9f837e708c9afdb701dd40bd4
 wh/8095489.jpg 9f16784e492f397dd54519168c29033de96fb417
