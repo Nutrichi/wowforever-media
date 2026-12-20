@@ -1452,8 +1452,11 @@ _astro/2026-10-18-wow-forever-dwarf-warrior-two-weapons.D9qvzq2n.jpg 667caf21fbf
 _astro/2026-10-18-wow-forever-dwarf-warrior-two-weapons.D9qvzq2n_17HraP.webp 6dab4d2b798cae110130c69a2bbadd1e11906d25
 _astro/2026-10-18-wow-forever-dwarf-warrior-two-weapons.D9qvzq2n_1KERzo.webp 36c0e70a1a7e793760596e6c0f974ef2ae117662
 _astro/2026-10-18-wow-forever-dwarf-warrior-two-weapons.D9qvzq2n_24J4LW.webp 6a899a7a43f8698552ea7d21ce895a4610154b21
+_astro/2026-10-18-wow-forever-dwarf-warrior-two-weapons.D9qvzq2n_OYKUV.webp ab67178d5d41ab555e05c4f1864dad74432976fc
+_astro/2026-10-18-wow-forever-dwarf-warrior-two-weapons.D9qvzq2n_Z10GnUl.webp 7609473005f9c8a40f63f1d231b443c133501cf5
 _astro/2026-10-18-wow-forever-dwarf-warrior-two-weapons.D9qvzq2n_Z1B4hJc.webp 5f53e8376ada2bc64455f5576d8a3e72d093b061
 _astro/2026-10-18-wow-forever-dwarf-warrior-two-weapons.D9qvzq2n_ZEzYKc.webp 7609473005f9c8a40f63f1d231b443c133501cf5
+_astro/2026-10-18-wow-forever-dwarf-warrior-two-weapons.D9qvzq2n_ZoJwU5.webp 9c7c2a003830f30a04522440b66dc31316681475
 _astro/2026-10-19-wow-forever-darnassus-temple-path.rGIRTioh.jpg 4abee5a34fafced17addd20d6e9f8eecc037f1d1
 _astro/2026-10-19-wow-forever-darnassus-temple-path.rGIRTioh_1gKfea.webp fee6310a6eef5933243eb7f80af32dd6261a7c75
 _astro/2026-10-19-wow-forever-darnassus-temple-path.rGIRTioh_DoP5q.webp 53631fd41d2bcd7fbe97a4d4cd6274d02812d231
@@ -2454,7 +2457,12 @@ _astro/2026-12-01-wow-forever-players-voice-vote.BxFkXQ_U_qaX3e.webp e896f972a00
 _astro/2026-12-01-wow-forever-ptr-battle-net-launcher.CknhJfZx_Zlx8Wk.webp 9549bd3faad09c156d69404b9a0123f62e50a162
 _astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C.jpg 924f2300463106e14323c5145b3c9ca378b3ce65
 _astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_1AAkkM.webp 0c179de2dd0556e1f8c0197c3bb28909501017bd
+_astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_2vpa52.webp 2afa970942a2c440204c3605b620cc8190009c93
+_astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_2wjwr2.webp 465e20a32965e5f309e52887f109bd65e9ee53d0
+_astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_Z1cSfx6.webp 80b03ba883c245d118819aadf0e7298859012c4f
+_astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_Z1p5elI.webp 391994cec4c0b502637e7ab5b526b051c981782d
 _astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_Z24tKJO.webp d7a222b74e7c77b30092e417998ed80b15187689
+_astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_ZgqgGa.webp a8ab2d6f572a18bbe7248c42c380ce6f75129bd4
 _astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_ZtAjGy.webp b25bf136e3e96d6afd9d88baaeb2dec3d94f8157
 _astro/2026-12-01-wow-forever-wetlands-thelgen-rock.B-vKvW4C_xX8NR.webp d7a222b74e7c77b30092e417998ed80b15187689
 _astro/2026-12-01-wow-forever-winterfall-ursa.A6VsvCDp_13gXwW.webp d5b3d0d8beca5d7e2dcf6262b01f99807cec4700
@@ -2584,6 +2592,7 @@ _astro/2026-12-18-wow-forever-professions-video.CTvuh2M6_Dm2tT.webp d274a5931c5e
 _astro/2026-12-18-wow-forever-professions-video.CTvuh2M6_JQ6tX.webp 42d49b4c4c42e634b99c16b42f71c0046c2bcd9d
 _astro/2026-12-18-wow-forever-professions-video.CTvuh2M6_Z1hSpmH.webp 42d49b4c4c42e634b99c16b42f71c0046c2bcd9d
 _astro/2026-12-18-wow-forever-professions-video.CTvuh2M6_Z2lrBji.webp 05b3352dc86687ad7f3ae3a23feb62a4a864f6af
+_astro/2026-12-20-wow-forever-zul-farrak-gold-farm.C3p6hV5Y.jpg 91959f4490303a58ac2562896fdddc8642e395ce
 _astro/blackfathom-deeps-1.NId82qe6_2lLnEl.webp 6a210364d98b7c3028d6a2804a123df6df65cef5
 _astro/blackfathom-deeps-1.NId82qe6_ZtXws4.webp 33a739d88ee66d3140dc6334a49ef556576410e0
 _astro/blackfathom-deeps-1.NId82qe6_x9bLB.webp 64ea5fcb159ecfd3b70bae901ccd798ce742f30c
@@ -7640,6 +7649,7 @@ wh/spell_holy_weaponmastery.jpg 1732f7128742bf857d259a7642263233bd9c6cf5
 wh/spell_holy_wordfortitude.jpg 0577d84989c0837ae77d52e7d8424f4c6ccb0bf9
 wh/spell_ice_lament.jpg 256169731de77a368667148325655eeea1e6bd3a
 wh/spell_ice_magicdamage.jpg 21ea2944f8834969f288d12472adf94e72dd428b
+wh/spell_lfieblood.jpg 1f3d202c93435b130d4eabff8dc516e03a159037
 wh/spell_lifegivingseed.jpg 990a42d2918793184eb4711b3813da6ce421d41d
 wh/spell_lightning_lightningbolt01.jpg 0cfbf0cf98a02d689a990f97e05e17d88fbc22f0
 wh/spell_mage_flameorb.jpg 2b4342f48c757b699873ee9b71edbfd3018d10a0
