@@ -2690,6 +2690,12 @@ _astro/2026-12-21-wow-forever-mossmane-groverunner.Cu0TWd4a_1E8cVo.webp 47b3c1a0
 _astro/2026-12-21-wow-forever-mossmane-groverunner.Cu0TWd4a_Z1zUqN.webp 47b3c1a04fad7d9ff4bbcbcd9fd16111d9309805
 _astro/2026-12-21-wow-forever-mossmane-groverunner.Cu0TWd4a_Z29MEtg.webp b6df9b78abbc8c392dec075c14f9c4b280716b04
 _astro/2026-12-21-wow-forever-mossmane-groverunner.Cu0TWd4a_cmuan.webp 5a115b82ae8b0eb3c5b0892d98e45a43ddd993fb
+_astro/alcaz-prison-1.Be7QH607_Z1DPd7Q.webp 09edf940256c524df5315865af8c0f87dad06e74
+_astro/alcaz-prison-1.Be7QH607_Z23JvmM.webp dbe2642479ef35508185b3514c78a5d2ef582651
+_astro/alcaz-prison-1.Be7QH607_ZmP1xv.webp fdb357bbf5f3fec639c9f48ebd5ac08565c21abe
+_astro/alcaz-prison-2.DbUyfuvm_1dFC0R.webp 90b628e76b426b6f09cd7dc67c8ed815d6740229
+_astro/alcaz-prison-2.DbUyfuvm_Z1uwPtd.webp 858af8adacca5c10430e9fb1136818a00415a1b6
+_astro/alcaz-prison-2.DbUyfuvm_ZdwDSR.webp 6052deb86517feed80cbaf973b5073168c1bff29
 _astro/blackfathom-deeps-1.NId82qe6_2lLnEl.webp 6a210364d98b7c3028d6a2804a123df6df65cef5
 _astro/blackfathom-deeps-1.NId82qe6_ZtXws4.webp 33a739d88ee66d3140dc6334a49ef556576410e0
 _astro/blackfathom-deeps-1.NId82qe6_x9bLB.webp 64ea5fcb159ecfd3b70bae901ccd798ce742f30c
@@ -2873,6 +2879,9 @@ _astro/shadowfang-keep-6.CED7oqCQ_Za1t3g.webp 95880d279b17ff922142cb9d1b6c5fb490
 _astro/shadowfang-keep-7.Yyx9PO20_Z1uXd04.webp ea2ae6a8361802deb27a8a31dfc23b90ab52596a
 _astro/shadowfang-keep-7.Yyx9PO20_Z2aOkDb.webp 0a0167231d5208ea7151f693045f71d1997f8a45
 _astro/shadowfang-keep-7.Yyx9PO20_Z4wNIa.webp 076b95c95cf10050d297870e295ec57365e3dc8c
+_astro/shapers-terrace-1.DRqzfUYp_1Sd7UI.webp c56565f1ddf2616abfa529604f9228b9bd434dd9
+_astro/shapers-terrace-1.DRqzfUYp_Z1CbRCB.webp 82aba99c1a7da321a06dd14f554f27d6b8829b16
+_astro/shapers-terrace-1.DRqzfUYp_Z1lqaE3.webp 8fee2c8bb49f4496019e900cde5bf54596bf918d
 _astro/stratholme-living-1.DAw5rdK2.jpg c9fe4a83f02dea349a6275f9fb91eb76f3bc58e3
 _astro/stratholme-living-1.DAw5rdK2_11WCx7.webp 7fa4b204acfbcd82e3fa2e56978097455474f3e5
 _astro/stratholme-living-1.DAw5rdK2_29X9Fk.webp 7fa4b204acfbcd82e3fa2e56978097455474f3e5
@@ -2898,6 +2907,12 @@ _astro/the-deadmines-1.Beg7pn21_pxSuN.webp f7a2288486c0418cf550e2ae6936113e4eab2
 _astro/the-deadmines-2.D71iOFXE_1Un9h9.webp 8d855dda0fa807125e027649d206bee69b6f66b5
 _astro/the-deadmines-2.D71iOFXE_1hK6gl.webp fbdc6ee9da0fa821840a8b06d0ba2090b055f824
 _astro/the-deadmines-2.D71iOFXE_Ucc2P.webp 0e51a5cb8c38ba88867bcbfd7a067a5adff6175a
+_astro/the-drowned-city-1.CmK4yFiP_1BRmXa.webp 4dab2ba482e44344caebd229d5778f0604aae302
+_astro/the-drowned-city-1.CmK4yFiP_2vnFYe.webp a103ab4040a046e049085b70252f68af825d97a3
+_astro/the-drowned-city-1.CmK4yFiP_ZkK9Lm.webp 2e9843d548f054e683201946e5c68f833a4277b7
+_astro/the-drowned-city-2.CcEPusCe_Z17jtrW.webp d9acb7b7a8c1cc945b6e4c7e5013b673a6afeba3
+_astro/the-drowned-city-2.CcEPusCe_Z1jfIRk.webp 2f888bb9a6af9c04d0efd903d3d24a6fe46d1b11
+_astro/the-drowned-city-2.CcEPusCe_Z2cL2So.webp 10e8a2d52fc1500804df867385d4c8b4611ac61d
 _astro/the-stockade-1.BYHZzrX4_1eOlzz.webp 4ebac280b2cf036bcb1eddde87a0a58c527ad451
 _astro/the-stockade-1.BYHZzrX4_2j4buc.webp d02e25b31332ece75cb8f99c6607ab50cd8dc04d
 _astro/the-stockade-1.BYHZzrX4_Z1MEAjd.webp 8ddc8a5cb8c774be43bcee127bd9e7ff0aa9a4d6
