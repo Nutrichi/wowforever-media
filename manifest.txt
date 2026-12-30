@@ -78,7 +78,11 @@ _astro/2026-09-17-wow-forever-the-barrens.BL0ANRql_Z16Ccf6.webp acc3ae2580100045
 _astro/2026-09-17-wow-forever-the-barrens.BL0ANRql_Z2eGRCO.webp 85eef2a2a29904050eb718bc22a7d11e54854143
 _astro/2026-09-17-wow-forever-the-barrens.BL0ANRql_b1U8S.webp 3a590033a26607577055c2c40c537f598018f50b
 _astro/2026-09-21-wow-forever-ashenvale.B6UrP45N.jpg be05aeac5ef41853289a2873f8e5afbb4e38a200
+_astro/2026-09-21-wow-forever-ashenvale.B6UrP45N_1XUKF1.webp 8435eff62ec4ae04f18b79733844613eb8e9bb02
 _astro/2026-09-21-wow-forever-ashenvale.B6UrP45N_F3U59.webp 40b0a92a1681a6713dded056008cd41cce02f5fe
+_astro/2026-09-21-wow-forever-ashenvale.B6UrP45N_Z1FcGWX.webp a0d2f427272ab15ede0ca03e4647f76180b98ddf
+_astro/2026-09-21-wow-forever-ashenvale.B6UrP45N_Z1OWdBF.webp a7d941d54a4930639ca39df5d3aebbcef0aa46c9
+_astro/2026-09-21-wow-forever-ashenvale.B6UrP45N_ZGeMU9.webp c92b935e99aabda08ec45d845e833056e2b6ccd6
 _astro/2026-09-21-wow-forever-ashenvale.B6UrP45N_ZaRw1P.webp c6c02fe8095f1b4f32ccd86457678b5d59998611
 _astro/2026-09-21-wow-forever-ashenvale.B6UrP45N_ZyaiEe.webp 0493466116650ee519226700004789821e5ae070
 _astro/2026-09-21-wow-forever-ashenvale.B6UrP45N_Zzr9gg.webp 785dc2e5eb71ed9098eceb7d6953bb80c819d922
@@ -621,9 +625,14 @@ _astro/2026-10-03-wow-forever-blackfathom-deeps-entrance-portal.CaA9dVu-_ZLHLKf.
 _astro/2026-10-03-wow-forever-blackfathom-deeps-entrance-portal.CaA9dVu-_ZbWYny.webp 24277293bb6f9b1c355893d59fbfee6eb48817c5
 _astro/2026-10-03-wow-forever-bloodmage-mantle.Bjbn3huL_u0DjC.webp 9d89e34a163d3f8d1d6dd97b9f23c6c18d72a208
 _astro/2026-10-03-wow-forever-books-on-a-library-shelf.BPUMG1ZY.jpg 476d896d58a4acf68c311a802d3965a601679082
+_astro/2026-10-03-wow-forever-books-on-a-library-shelf.BPUMG1ZY_1BiG3M.webp fd1dff356a0d9abd83521feef269dfa404ccb723
+_astro/2026-10-03-wow-forever-books-on-a-library-shelf.BPUMG1ZY_1FPCbX.webp 9c7a4202fdfc4679933adab19b9bd3e325a5b9ac
 _astro/2026-10-03-wow-forever-books-on-a-library-shelf.BPUMG1ZY_25M7f7.webp f8a49cc04a6ea09ada67b02e673e7aa09450e78f
 _astro/2026-10-03-wow-forever-books-on-a-library-shelf.BPUMG1ZY_2e3NkH.webp ce5226b86a7770805c569773c3c54a1ce47b6f61
+_astro/2026-10-03-wow-forever-books-on-a-library-shelf.BPUMG1ZY_Ol1bn.webp 126833f50ac435bbdad10aa33cbb296cd3c54fab
+_astro/2026-10-03-wow-forever-books-on-a-library-shelf.BPUMG1ZY_Z131OSE.webp 9ef4bf1997c7d80e404ef8a9a0c6bb581d864bc5
 _astro/2026-10-03-wow-forever-books-on-a-library-shelf.BPUMG1ZY_Z1a0H2m.webp ce5226b86a7770805c569773c3c54a1ce47b6f61
+_astro/2026-10-03-wow-forever-books-on-a-library-shelf.BPUMG1ZY_Z1goNxD.webp eae5548a2a04702aa89961d95c8ada134a06db7f
 _astro/2026-10-03-wow-forever-books-on-a-library-shelf.BPUMG1ZY_Z27Tpye.webp 68ce7b7448be6453b599a8596043c7ba30e4cbf4
 _astro/2026-10-03-wow-forever-books-on-a-library-shelf.BPUMG1ZY_ZCG7Uz.webp 3316d762fd63aff02bc71fa9fca190f817b0d415
 _astro/2026-10-03-wow-forever-class-highlights-part-2.BRSQoHk0.jpg e4440fd441f0970c4e8ed33dc4077e96b7f20909
@@ -1086,7 +1095,12 @@ _astro/2026-10-07-wow-forever-ironforge-crowd.CQCGKO8y_Z2n0nqO.webp 7649202c0720
 _astro/2026-10-07-wow-forever-ironforge-crowd.CQCGKO8y_ZjeWuA.webp 7e9a44e49389c523b150c4a0858c06c9edbc6820
 _astro/2026-10-07-wow-forever-lfg-playstyle.DWGdxacq_A6Pl0.webp 9443a9c8dcd71b94714142cdc68ba2bf5dcc35ce
 _astro/2026-10-07-wow-forever-midnight-premade-groups.BoJt6S63_1jRt0f.webp 7e21ec85b7e627182ad7532b54a5b66a4b72bddb
+_astro/2026-10-07-wow-forever-pvp-pane.DlrdBgyT.jpg a4772c37d8fbbe19219ab4f96800fafedbcac73d
+_astro/2026-10-07-wow-forever-pvp-pane.DlrdBgyT_2eTIMM.webp b2771d42116666a0613fa4256d0062a95a5e5657
+_astro/2026-10-07-wow-forever-pvp-pane.DlrdBgyT_Z1gSoYd.webp ac0cfcb167282fd55f0824a5e9c9f775eb0e5308
+_astro/2026-10-07-wow-forever-pvp-pane.DlrdBgyT_Z1maQxq.webp 49f194bec636d0473ec9897be877efb42f0df3af
 _astro/2026-10-07-wow-forever-pvp-pane.DlrdBgyT_ZLN5co.webp ad898482dc9a7afc9d83fe7d5fe50f5fba47a16f
+_astro/2026-10-07-wow-forever-pvp-pane.DlrdBgyT_q6x0w.webp 820adda83d74f047d907f130d73c9beb4bdc8633
 _astro/2026-10-07-wow-forever-scarlet-crusade-set.CF7_is0R.jpg 0aed44861ed4b27a82d6bea6fa7e94cd8ba2d714
 _astro/2026-10-07-wow-forever-scarlet-crusade-set.CF7_is0R_1yBsH7.webp de3dea44c70931d0aed559164fd4d5f08844fd1f
 _astro/2026-10-07-wow-forever-scarlet-crusade-set.CF7_is0R_1yIjHv.webp ced908425badf186847790c3880d47b86b41a660
@@ -1548,8 +1562,10 @@ _astro/2026-10-19-wow-forever-mage-casting-in-razorfen-kraul.XrLdSaXJ_1APQXt.web
 _astro/2026-10-19-wow-forever-mage-casting-in-razorfen-kraul.XrLdSaXJ_29YDdQ.webp 49a662a56f2a9ec3282173d973172192f9ad3539
 _astro/2026-10-19-wow-forever-mage-casting-in-razorfen-kraul.XrLdSaXJ_2gsBR7.webp 5e9ac81a9e68e22169ceae44d46c1f165599756f
 _astro/2026-10-19-wow-forever-mage-casting-in-razorfen-kraul.XrLdSaXJ_GLmay.webp 60b72ba2a3655a015e1a3fde19ff13a821c1e3aa
+_astro/2026-10-19-wow-forever-mage-casting-in-razorfen-kraul.XrLdSaXJ_NlLc8.webp 926c691feb58f4b57e989c8e2dd13de544cfe56f
 _astro/2026-10-19-wow-forever-mage-casting-in-razorfen-kraul.XrLdSaXJ_Z1NngWg.webp aad40c1dcead5a59941a2ba40b5f1cd159cdc4dd
 _astro/2026-10-19-wow-forever-mage-casting-in-razorfen-kraul.XrLdSaXJ_Z2m3IkH.webp 003137bdda360506ee1722ce9ece29f5a7034385
+_astro/2026-10-19-wow-forever-mage-casting-in-razorfen-kraul.XrLdSaXJ_Z2mw3cD.webp dc0dc820a5efdd346a1a830a3097a00facb9f5dc
 _astro/2026-10-19-wow-forever-mage-casting-in-razorfen-kraul.XrLdSaXJ_omtg3.webp 240c63b1c26498de8900ba7ae3044dc49b0b0495
 _astro/2026-10-19-wow-forever-night-elf-hunter-and-wolf.4zt5bFR7.jpg 3df9461a549493c792ce5319d9da9491a6fc3a5f
 _astro/2026-10-19-wow-forever-night-elf-hunter-and-wolf.4zt5bFR7_110YfC.webp 81bfec470d14fccee4cf9793aa1805e1736482c8
@@ -3614,6 +3630,7 @@ wh/ability_mage_wintersgrasp.jpg 3dd70728c1f862c54ed4850493f8278a73b71395
 wh/ability_mage_worldinflames.jpg 47133037eeb62ccba7016b33af3e0b644d72886b
 wh/ability_marksmanship.jpg 6edfecf90be5bb13f366667ec43abd7b41a802a1
 wh/ability_meleedamage.jpg 3c80697852258735a1403b57d5b9d860bebc2eb7
+wh/ability_monk_roundhousekick.jpg 2d05bf6663bd88a56c94624d7479c4da71018980
 wh/ability_monk_rushingjadewind.jpg cff8d15c35a9b5da8b7a44b1a6f8a2e7f9179ad6
 wh/ability_mount_blackdirewolf.jpg 7293c83fbad210c289f9f04117545f84814243d5
 wh/ability_mount_blackpanther.jpg 87fa7f2092eac37b41d4d304e6ddc93558df82d9
@@ -7784,6 +7801,7 @@ wh/spell_holy_borrowedtime.jpg fa7c75a88680adb477c806ba32d0adef70d1fefb
 wh/spell_holy_championsbond.jpg b133fd521e65f1bc91ec4829825400007b437acf
 wh/spell_holy_chastise.jpg 340af3fac82e1c6dc0c24eef9916be2c851613b0
 wh/spell_holy_circleofrenewal.jpg d9aa5c9348fd8ca98bcffbe0d9a01502506d923a
+wh/spell_holy_circleofrenewal_shadow.jpg 44deda72cc95c66af0ff6e532205e4059b3b69eb
 wh/spell_holy_crusade.jpg 1b3868400c24231fa19acb7da5abc2eb5c19c039
 wh/spell_holy_crusaderaura.jpg e81819a1957dcaa28bfe31569861a797cf233898
 wh/spell_holy_crusaderstrike.jpg 6e440ea015433541f8785d90204535c605fc27cb
@@ -8129,6 +8147,7 @@ wh/spell_unused2.jpg 115e7666085910e880081157bb5c25098389cc7f
 wh/spell_warlock_demonbolt.jpg 64587decdb2b0d1401a72fc9a1ecdaf27efac408
 wh/spell_warlock_demonicportal_green.jpg 17d964961cc38b50ca159ae3601a6d5207edd383
 wh/spell_warlock_demonsoul.jpg ae8c36899b5a43bde33cf58d9e82d20dde4385b6
+wh/spell_warlock_demonwrath.jpg 7d95ef24912a0c483edb98ca6460bc2b89b8711f
 wh/stave_2h_tarecgosa_e_01stagefinal.jpg cb76365ef59c1e9e7a0be8095a9febdca10f61c2
 wh/talentspec_druid_feral_bear.jpg 97f6d581ceb9f482df30541009f98b57ec2993cc
 wh/temp.jpg c0ddde5f26becc96714994099f04e713873ebe47
