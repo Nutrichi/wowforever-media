@@ -1049,8 +1049,12 @@ _astro/2026-10-07-wow-forever-alterac-valley-pvp.CUA4MMXu_jmbsC.webp 617db6e131f
 _astro/2026-10-07-wow-forever-booty-bay-harbour.BT-0iyQc.jpg 2641ce441d148c7634735dd342e3b6c26b7592b1
 _astro/2026-10-07-wow-forever-booty-bay-harbour.BT-0iyQc_1BCXvF.webp d28cae6b9a5f00f1227c51baf5a0be2cf41c79bc
 _astro/2026-10-07-wow-forever-booty-bay-harbour.BT-0iyQc_1IDCnT.webp 8d2b24ed104a81f69a8a49ae24e7d230503d05c5
+_astro/2026-10-07-wow-forever-booty-bay-harbour.BT-0iyQc_1z8u3f.webp a2b0790efbd85e93d0194e29a39c6486c799de7f
 _astro/2026-10-07-wow-forever-booty-bay-harbour.BT-0iyQc_Xg0JL.webp 075c0be2bc203b9ee0e48090370a2933128e6183
+_astro/2026-10-07-wow-forever-booty-bay-harbour.BT-0iyQc_Z1M9xfm.webp 6956587903c9a62302dedfe762e73196cb2a6b76
+_astro/2026-10-07-wow-forever-booty-bay-harbour.BT-0iyQc_Z4fqJ2.webp 565f7fd87df70afd8a4728a09481b9097b5965dc
 _astro/2026-10-07-wow-forever-booty-bay-harbour.BT-0iyQc_ZaRy4W.webp 8d2b24ed104a81f69a8a49ae24e7d230503d05c5
+_astro/2026-10-07-wow-forever-booty-bay-harbour.BT-0iyQc_ZoqJyR.webp c7de2df98a24eb0e147575fe6f04c02a6ca06803
 _astro/2026-10-07-wow-forever-booty-bay-harbour.BT-0iyQc_lmu5r.webp 11e9dd69527829ecde9d26567500029c6ede66ab
 _astro/2026-10-07-wow-forever-chain-of-the-scarlet-crusade-bonuses.6hJUWjsN_1a1eox.webp a96c03359cc501a86399bdc5b45527a831b74fa7
 _astro/2026-10-07-wow-forever-chain-of-the-scarlet-crusade-pieces.DHHze7Fy.jpg 3018b37ff7974e298ee995789eeb0b90f04a9347
@@ -2565,9 +2569,13 @@ _astro/2026-12-02-wow-forever-frozen-cave-pool.DzWKbtjI_2sFgD0.webp 64d77e91362b
 _astro/2026-12-02-wow-forever-frozen-cave-pool.DzWKbtjI_ZplI8n.webp edb62ab37021205fa757e77451f0b6c356f879e9
 _astro/2026-12-02-wow-forever-merchant-camp-crates.DHeA3bJv.jpg 3b1d2edd380fc7834511c2b2ca3887a1b21838c1
 _astro/2026-12-02-wow-forever-merchant-camp-crates.DHeA3bJv_2bx8HU.webp f3b47935fd13d2540206b1ec7ed7c673b6bd7610
+_astro/2026-12-02-wow-forever-merchant-camp-crates.DHeA3bJv_TEiKe.webp d3da20cf8782f6edb290b71240c28fc8a38e3665
+_astro/2026-12-02-wow-forever-merchant-camp-crates.DHeA3bJv_Z1Hk6Lq.webp 55205c249d0b9924a9dbb8e5a4ba79de238da909
 _astro/2026-12-02-wow-forever-merchant-camp-crates.DHeA3bJv_Z1LkRuU.webp d6d88a1cc1facdb27598db3558bed6fd5e428229
 _astro/2026-12-02-wow-forever-merchant-camp-crates.DHeA3bJv_Z1Nlirt.webp 547a1d4ed8dfea9a7e4c746826c8f9591d1536f6
+_astro/2026-12-02-wow-forever-merchant-camp-crates.DHeA3bJv_Z1OeRjk.webp bd6067bd833d9edf7d6e16fd946f96bb619c409a
 _astro/2026-12-02-wow-forever-merchant-camp-crates.DHeA3bJv_Z28EtWl.webp 8e04be3d87bcb4d2ee48afa9d7ba348451b9dced
+_astro/2026-12-02-wow-forever-merchant-camp-crates.DHeA3bJv_ZCoq9l.webp f835551b2cd0ebe29e82890b27f29197f6598036
 _astro/2026-12-02-wow-forever-merchant-camp-crates.DHeA3bJv_seWa1.webp d6d88a1cc1facdb27598db3558bed6fd5e428229
 _astro/2026-12-02-wow-forever-solo-all-dungeons.6t9hkebW.jpg 24b756c8d35d9f0be655e5a678b4239459598c7e
 _astro/2026-12-02-wow-forever-solo-all-dungeons.6t9hkebW_1gRqwW.webp 2c53c8b1aa8b132479fa9459b952eae7ac1151c6
@@ -4619,6 +4627,7 @@ wh/inv_craneskyborneswiftmount_c60_gray.jpg e84b14e9362266829e292597db5eb0968d5c
 wh/inv_craneskyborneswiftmount_c60_white.jpg a9965e8fa1b144f13124fb27e8b8577b8d3d7345
 wh/inv_crate_01.jpg 0f2a1c272d3ab30ec6983a401fcf8440d8f3bd4e
 wh/inv_crate_02.jpg 5a0dc42cbc896067ffbd05b4106b08ead1b8bac3
+wh/inv_crate_03.jpg 184f367f0c3a6542063b5541d88ad0b346d99ba6
 wh/inv_crate_05.jpg bad9d4d7d350ebb209debcb4b5ff545a689da7f3
 wh/inv_crate_06.jpg 7cdcb5b38bf09ea888da36fb743fcc6a667272ac
 wh/inv_crate_09.jpg 1219532f80025d8d32bfa58ff5d4de2caea57893
